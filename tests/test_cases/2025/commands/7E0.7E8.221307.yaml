@@ -4,3 +4,15 @@ test_cases:
     SENTRA_AC_COMP: 0
     SENTRA_IDLE_CTRL_MODE: 0
   response: '7E8056213070442'
+- expected_values:
+    SENTRA_AC_COMP: 0
+    SENTRA_IDLE_CTRL_MODE: 1
+  response: '7E8056213070642'
+- expected_values:
+    SENTRA_AC_COMP: 1
+    SENTRA_IDLE_CTRL_MODE: 0
+  response: '7E8056213074442'
+- expected_values:
+    SENTRA_AC_COMP: 1
+    SENTRA_IDLE_CTRL_MODE: 1
+  response: '7E8056213074642'
